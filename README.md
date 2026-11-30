@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--rc-testing-2027-1--msagolj.aem.page/
+- Live: https://main--rc-testing-2027-1--msagolj.aem.live/
 
 ## Documentation
 
